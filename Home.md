@@ -1,6 +1,5 @@
-# This Wiki consists of two chapters:
-
-It's still under construction, please open an issue if you're missing something or want me to finish a specific part of it earlier.
+The wiki still under construction, please open an issue if you're missing something
+or want me to finish a specific part of it earlier.
 
 ##    How to use the SimplePackets API
 - [Adding SimplePackets as dependency](How-to-add-SimplePackets-as-dependency)
